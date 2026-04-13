@@ -94,8 +94,11 @@ border
   margin-bottom: 12px;
 }
 
-.avatar1 {
+.header-section1 .avatar-small {
   background-color: #f9cc16;
+}
+
+.avatar-small {
   height: 40px;
   width: 40px;
   border-radius: 50%;
@@ -132,7 +135,7 @@ border
   font-weight: 700;
 }
 
-.avatar2 {
+.avatar-large {
   background-color: #f9cc16;
   height: 60px;
   width: 60px;
